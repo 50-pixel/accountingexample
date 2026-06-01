@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice | AccountWise Basics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="AccountWise Basics home">
+      <span class="brand-mark">AW</span>
+      <span>AccountWise Basics</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="lessons.html">Lessons</a>
+      <a href="practice.html" aria-current="page">Practice</a>
+      <a href="examples.html">Examples</a>
+      <a href="glossary.html">Glossary</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Double-entry practice</p>
+      <h1>Complete the missing side of the entry.</h1>
+      <p class="hero-text">One side is already filled in. Think about the account that changes on the other side, then reveal the answer.</p>
+    </section>
+
+    <section class="section practice-section">
+      <div class="practice-copy">
+        <p class="eyebrow">Quick quiz</p>
+        <h2>Check the rules before trying the missing entries.</h2>
+        <p>These questions test the ideas behind double entry, accruals, and business records.</p>
+      </div>
+
+      <div class="practice-tools">
+        <div class="quiz-shell">
+          <div class="quiz-topline">
+            <span id="question-count">Question 1 of 4</span>
+            <span id="score">Score: 0</span>
+          </div>
+          <h3 id="question-title">Loading question...</h3>
+          <div class="answer-list" id="answer-list"></div>
+          <div class="feedback" id="feedback" aria-live="polite"></div>
+          <button class="button primary full-width" id="next-question" type="button">Next question</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Fill-in entries</p>
+        <h2>Reveal the answer when you are ready.</h2>
+      </div>
+      <div class="practice-card-grid">
+        <article class="fill-card">
+          <span class="example-number">01</span>
+          <h3>Credit sale</h3>
+          <p>A business makes credit sales of €500.</p>
+          <div class="given-entry"><strong>Given:</strong> Credit Sales €500</div>
+          <label for="entry-1">Missing side</label>
+          <input id="entry-1" type="text" placeholder="Debit ...">
+          <button class="button secondary reveal-answer" type="button" data-answer="answer-1">Reveal answer</button>
+          <div class="trainer-answer" id="answer-1" hidden>
+            <strong>Debit Receivables €500</strong>
+            <p>Why: the customer now owes the business money, so receivables increase. Assets increase with a debit.</p>
+          </div>
+        </article>
+
+        <article class="fill-card">
+          <span class="example-number">02</span>
+          <h3>Equipment bought for cash</h3>
+          <p>A business buys equipment for cash of €1,000.</p>
+          <div class="given-entry"><strong>Given:</strong> Debit Equipment €1,000</div>
+          <label for="entry-2">Missing side</label>
+          <input id="entry-2" type="text" placeholder="Credit ...">
+          <button class="button secondary reveal-answer" type="button" data-answer="answer-2">Reveal answer</button>
+          <div class="trainer-answer" id="answer-2" hidden>
+            <strong>Credit Cash/Bank €1,000</strong>
+            <p>Why: equipment increases, but cash leaves the business. Cash is an asset, and assets decrease with a credit.</p>
+          </div>
+        </article>
+
+        <article class="fill-card">
+          <span class="example-number">03</span>
+          <h3>Customer pays an old debt</h3>
+          <p>A customer pays €300 owed from earlier credit sales.</p>
+          <div class="given-entry"><strong>Given:</strong> Debit Cash/Bank €300</div>
+          <label for="entry-3">Missing side</label>
+          <input id="entry-3" type="text" placeholder="Credit ...">
+          <button class="button secondary reveal-answer" type="button" data-answer="answer-3">Reveal answer</button>
+          <div class="trainer-answer" id="answer-3" hidden>
+            <strong>Credit Receivables €300</strong>
+            <p>Why: the business receives cash, and the customer's debt is reduced. Receivables decrease with a credit.</p>
+          </div>
+        </article>
+
+        <article class="fill-card">
+          <span class="example-number">04</span>
+          <h3>Owner adds capital</h3>
+          <p>The owner pays €2,000 into the business bank account.</p>
+          <div class="given-entry"><strong>Given:</strong> Debit Cash/Bank €2,000</div>
+          <label for="entry-4">Missing side</label>
+          <input id="entry-4" type="text" placeholder="Credit ...">
+          <button class="button secondary reveal-answer" type="button" data-answer="answer-4">Reveal answer</button>
+          <div class="trainer-answer" id="answer-4" hidden>
+            <strong>Credit Capital €2,000</strong>
+            <p>Why: the business has more cash and the owner's claim on the business increases.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>AccountWise Basics helps students build accounting confidence one transaction at a time.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

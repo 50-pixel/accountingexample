@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examples | AccountWise Basics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="AccountWise Basics home">
+      <span class="brand-mark">AW</span>
+      <span>AccountWise Basics</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="lessons.html">Lessons</a>
+      <a href="practice.html">Practice</a>
+      <a href="examples.html" aria-current="page">Examples</a>
+      <a href="glossary.html">Glossary</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Accounting statements</p>
+      <h1>Clear examples of the statements beginners meet first.</h1>
+      <p class="hero-text">Each table is simplified, but it follows the layout and logic used in real accounting statements.</p>
+    </section>
+
+    <section class="section examples-section">
+      <div class="section-heading">
+        <p class="eyebrow">Worked transactions</p>
+        <h2>Follow common transactions from story to journal entry.</h2>
+      </div>
+      <div class="example-grid">
+        <article class="worked-example">
+          <div class="example-number">01</div>
+          <h3>Owner invests cash</h3>
+          <p>The owner puts €5,000 into the business bank account.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Account</th>
+                <th>Debit</th>
+                <th>Credit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Bank</td><td>€5,000</td><td></td></tr>
+              <tr><td>Capital</td><td></td><td>€5,000</td></tr>
+            </tbody>
+          </table>
+          <p class="why">Why: the business receives an asset, and the owner's equity increases.</p>
+        </article>
+
+        <article class="worked-example">
+          <div class="example-number">02</div>
+          <h3>Sale on credit</h3>
+          <p>The business sells services for €800 and the customer will pay later.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Account</th>
+                <th>Debit</th>
+                <th>Credit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Receivables</td><td>€800</td><td></td></tr>
+              <tr><td>Sales revenue</td><td></td><td>€800</td></tr>
+            </tbody>
+          </table>
+          <p class="why">Why: the customer owes the business, and revenue has been earned.</p>
+        </article>
+
+        <article class="worked-example">
+          <div class="example-number">03</div>
+          <h3>Pay rent</h3>
+          <p>The business pays €600 rent by bank transfer.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Account</th>
+                <th>Debit</th>
+                <th>Credit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Rent expense</td><td>€600</td><td></td></tr>
+              <tr><td>Bank</td><td></td><td>€600</td></tr>
+            </tbody>
+          </table>
+          <p class="why">Why: rent is an expense, and the business bank balance falls.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section statement-stack">
+      <article class="statement-card">
+        <div>
+          <p class="eyebrow">Trial balance</p>
+          <h2>Checks that total debits equal total credits.</h2>
+          <p>A trial balance lists ledger balances before preparing final statements.</p>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Account</th>
+              <th>Debit €</th>
+              <th>Credit €</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Cash/Bank</td><td>4,200</td><td></td></tr>
+            <tr><td>Inventory</td><td>1,300</td><td></td></tr>
+            <tr><td>Equipment</td><td>5,000</td><td></td></tr>
+            <tr><td>Capital</td><td></td><td>7,000</td></tr>
+            <tr><td>Sales revenue</td><td></td><td>4,500</td></tr>
+            <tr><td>Rent expense</td><td>600</td><td></td></tr>
+            <tr><td>Wages expense</td><td>400</td><td></td></tr>
+            <tr class="total-row"><td>Total</td><td>11,500</td><td>11,500</td></tr>
+          </tbody>
+        </table>
+        <p class="notice"><strong>Notice:</strong> equal totals do not prove every entry is correct, but they show debits and credits balance.</p>
+      </article>
+
+      <article class="statement-card">
+        <div>
+          <p class="eyebrow">Statement of profit or loss</p>
+          <h2>Shows income, expenses, and profit for a period.</h2>
+          <p>This statement answers: did the business make a profit or a loss?</p>
+        </div>
+        <table>
+          <tbody>
+            <tr><th colspan="2">For the year ended 31 December 2026</th></tr>
+            <tr><td>Sales revenue</td><td>12,000</td></tr>
+            <tr><td>Less: cost of sales</td><td>(5,000)</td></tr>
+            <tr class="subtotal-row"><td>Gross profit</td><td>7,000</td></tr>
+            <tr><td>Rent expense</td><td>(1,200)</td></tr>
+            <tr><td>Wages expense</td><td>(2,100)</td></tr>
+            <tr><td>Depreciation</td><td>(600)</td></tr>
+            <tr class="total-row"><td>Profit for the year</td><td>3,100</td></tr>
+          </tbody>
+        </table>
+        <p class="notice"><strong>Notice:</strong> gross profit comes before other expenses; profit is what remains after expenses.</p>
+      </article>
+
+      <article class="statement-card">
+        <div>
+          <p class="eyebrow">Statement of financial position</p>
+          <h2>Shows assets, liabilities, and equity at one date.</h2>
+          <p>Also called a balance sheet, it shows what the business owns and owes.</p>
+        </div>
+        <table>
+          <tbody>
+            <tr><th colspan="2">As at 31 December 2026</th></tr>
+            <tr class="subtotal-row"><td>Non-current assets</td><td>4,400</td></tr>
+            <tr><td>Inventory</td><td>1,300</td></tr>
+            <tr><td>Receivables</td><td>900</td></tr>
+            <tr><td>Cash/Bank</td><td>2,200</td></tr>
+            <tr class="subtotal-row"><td>Total assets</td><td>8,800</td></tr>
+            <tr><td>Payables</td><td>(700)</td></tr>
+            <tr class="subtotal-row"><td>Net assets</td><td>8,100</td></tr>
+            <tr><td>Capital</td><td>5,000</td></tr>
+            <tr><td>Profit for the year</td><td>3,100</td></tr>
+            <tr class="total-row"><td>Equity</td><td>8,100</td></tr>
+          </tbody>
+        </table>
+        <p class="notice"><strong>Notice:</strong> net assets should agree with the owner's equity section.</p>
+      </article>
+
+      <article class="statement-card">
+        <div>
+          <p class="eyebrow">Consolidated profit or loss</p>
+          <h2>Combines a parent and subsidiary as one group.</h2>
+          <p>Consolidated statements remove internal group trading so the group is shown as one economic unit.</p>
+        </div>
+        <table>
+          <tbody>
+            <tr><th colspan="2">Group statement for the year ended 31 December 2026</th></tr>
+            <tr><td>Group revenue</td><td>80,000</td></tr>
+            <tr><td>Less: cost of sales</td><td>(46,000)</td></tr>
+            <tr class="subtotal-row"><td>Gross profit</td><td>34,000</td></tr>
+            <tr><td>Operating expenses</td><td>(18,000)</td></tr>
+            <tr class="total-row"><td>Profit for the year</td><td>16,000</td></tr>
+            <tr><td>Attributable to parent shareholders</td><td>13,600</td></tr>
+            <tr><td>Attributable to non-controlling interest</td><td>2,400</td></tr>
+          </tbody>
+        </table>
+        <p class="notice"><strong>Notice:</strong> profit is split between parent shareholders and outside owners of the subsidiary.</p>
+      </article>
+
+      <article class="statement-card">
+        <div>
+          <p class="eyebrow">Consolidated financial position</p>
+          <h2>Shows the group assets, liabilities, and equity.</h2>
+          <p>This statement adds parent and subsidiary balances, adjusts for goodwill, and removes internal balances.</p>
+        </div>
+        <table>
+          <tbody>
+            <tr><th colspan="2">Group statement as at 31 December 2026</th></tr>
+            <tr><td>Property, plant and equipment</td><td>120,000</td></tr>
+            <tr><td>Goodwill</td><td>8,000</td></tr>
+            <tr class="subtotal-row"><td>Non-current assets</td><td>128,000</td></tr>
+            <tr><td>Inventory</td><td>22,000</td></tr>
+            <tr><td>Receivables</td><td>18,000</td></tr>
+            <tr><td>Cash/Bank</td><td>10,000</td></tr>
+            <tr class="subtotal-row"><td>Total assets</td><td>178,000</td></tr>
+            <tr><td>Payables and loans</td><td>(62,000)</td></tr>
+            <tr><td>Parent equity</td><td>92,000</td></tr>
+            <tr><td>Non-controlling interest</td><td>24,000</td></tr>
+            <tr class="total-row"><td>Equity and liabilities</td><td>178,000</td></tr>
+          </tbody>
+        </table>
+        <p class="notice"><strong>Notice:</strong> total assets equal total equity plus liabilities, and non-controlling interest is shown separately.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>AccountWise Basics helps students build accounting confidence one transaction at a time.</p>
+  </footer>
+</body>
+</html>
